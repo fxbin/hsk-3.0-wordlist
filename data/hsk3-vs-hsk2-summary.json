@@ -1,0 +1,544 @@
+{
+  "datasetVersion": "2025-syllabus-14c1d837177aca35",
+  "generatedAt": "2026-11-26T15:56:13.912Z",
+  "totalUniqueNewWords": 10896,
+  "totalUniqueOldWords": 4993,
+  "totalRemovedWords": 191,
+  "attribution": "HSK 3.0 (2025) syllabus structure; reference dictionary definitions from CC-CEDICT (CC BY-SA 4.0).",
+  "levels": [
+    {
+      "band": "1",
+      "levelNum": 1,
+      "label": "HSK 1",
+      "exclusiveCount": 300,
+      "cumulativeCount": 300,
+      "oldExclusiveCount": 150,
+      "oldCumulativeCount": 150,
+      "charactersCount": 246,
+      "grammarCount": 66,
+      "newOnlyCount": 91,
+      "movedCount": 66,
+      "sameLevelCount": 143
+    },
+    {
+      "band": "2",
+      "levelNum": 2,
+      "label": "HSK 2",
+      "exclusiveCount": 197,
+      "cumulativeCount": 497,
+      "oldExclusiveCount": 147,
+      "oldCumulativeCount": 297,
+      "charactersCount": 125,
+      "grammarCount": 75,
+      "newOnlyCount": 83,
+      "movedCount": 44,
+      "sameLevelCount": 70
+    },
+    {
+      "band": "3",
+      "levelNum": 3,
+      "label": "HSK 3",
+      "exclusiveCount": 491,
+      "cumulativeCount": 988,
+      "oldExclusiveCount": 298,
+      "oldCumulativeCount": 595,
+      "charactersCount": 284,
+      "grammarCount": 96,
+      "newOnlyCount": 186,
+      "movedCount": 79,
+      "sameLevelCount": 226
+    },
+    {
+      "band": "4",
+      "levelNum": 4,
+      "label": "HSK 4",
+      "exclusiveCount": 990,
+      "cumulativeCount": 1978,
+      "oldExclusiveCount": 598,
+      "oldCumulativeCount": 1193,
+      "charactersCount": 441,
+      "grammarCount": 95,
+      "newOnlyCount": 381,
+      "movedCount": 146,
+      "sameLevelCount": 463
+    },
+    {
+      "band": "5",
+      "levelNum": 5,
+      "label": "HSK 5",
+      "exclusiveCount": 1579,
+      "cumulativeCount": 3557,
+      "oldExclusiveCount": 1300,
+      "oldCumulativeCount": 2493,
+      "charactersCount": 431,
+      "grammarCount": 70,
+      "newOnlyCount": 598,
+      "movedCount": 212,
+      "sameLevelCount": 769
+    },
+    {
+      "band": "6",
+      "levelNum": 6,
+      "label": "HSK 6",
+      "exclusiveCount": 1777,
+      "cumulativeCount": 5334,
+      "oldExclusiveCount": 2500,
+      "oldCumulativeCount": 4993,
+      "charactersCount": 413,
+      "grammarCount": 50,
+      "newOnlyCount": 841,
+      "movedCount": 257,
+      "sameLevelCount": 679
+    },
+    {
+      "band": "7-9",
+      "levelNum": 7,
+      "label": "HSK 7–9",
+      "exclusiveCount": 5562,
+      "cumulativeCount": 10896,
+      "oldExclusiveCount": 0,
+      "oldCumulativeCount": null,
+      "charactersCount": null,
+      "grammarCount": null,
+      "newOnlyCount": 3914,
+      "movedCount": 1648,
+      "sameLevelCount": 0
+    }
+  ],
+  "diffSummaries": [
+    {
+      "level": 1,
+      "oldCount": 150,
+      "newCount": 300,
+      "known": 143,
+      "knownPct": 48,
+      "toLearn": 157,
+      "brandNew": 91,
+      "fromHigherOld": 66,
+      "sameLevel": 143,
+      "movedIn": 0,
+      "movedUp": 4,
+      "removed": 3
+    },
+    {
+      "level": 2,
+      "oldCount": 297,
+      "newCount": 497,
+      "known": 271,
+      "knownPct": 55,
+      "toLearn": 226,
+      "brandNew": 174,
+      "fromHigherOld": 52,
+      "sameLevel": 213,
+      "movedIn": 58,
+      "movedUp": 17,
+      "removed": 9
+    },
+    {
+      "level": 3,
+      "oldCount": 595,
+      "newCount": 988,
+      "known": 550,
+      "knownPct": 56,
+      "toLearn": 438,
+      "brandNew": 360,
+      "fromHigherOld": 78,
+      "sameLevel": 439,
+      "movedIn": 111,
+      "movedUp": 25,
+      "removed": 20
+    },
+    {
+      "level": 4,
+      "oldCount": 1193,
+      "newCount": 1978,
+      "known": 1095,
+      "knownPct": 55,
+      "toLearn": 883,
+      "brandNew": 741,
+      "fromHigherOld": 142,
+      "sameLevel": 902,
+      "movedIn": 193,
+      "movedUp": 65,
+      "removed": 33
+    },
+    {
+      "level": 5,
+      "oldCount": 2493,
+      "newCount": 3557,
+      "known": 2050,
+      "knownPct": 58,
+      "toLearn": 1507,
+      "brandNew": 1339,
+      "fromHigherOld": 168,
+      "sameLevel": 1671,
+      "movedIn": 379,
+      "movedUp": 380,
+      "removed": 63
+    },
+    {
+      "level": 6,
+      "oldCount": 4993,
+      "newCount": 5334,
+      "known": 3154,
+      "knownPct": 59,
+      "toLearn": 2180,
+      "brandNew": 2180,
+      "fromHigherOld": 0,
+      "sameLevel": 2350,
+      "movedIn": 804,
+      "movedUp": 1648,
+      "removed": 191
+    }
+  ],
+  "crossMatrix": {
+    "1": [
+      {
+        "targetBand": "1",
+        "targetLevelNum": 1,
+        "covered": 143,
+        "total": 300,
+        "pct": 48,
+        "toLearn": 157
+      },
+      {
+        "targetBand": "2",
+        "targetLevelNum": 2,
+        "covered": 146,
+        "total": 497,
+        "pct": 29,
+        "toLearn": 351
+      },
+      {
+        "targetBand": "3",
+        "targetLevelNum": 3,
+        "covered": 146,
+        "total": 988,
+        "pct": 15,
+        "toLearn": 842
+      },
+      {
+        "targetBand": "4",
+        "targetLevelNum": 4,
+        "covered": 146,
+        "total": 1978,
+        "pct": 7,
+        "toLearn": 1832
+      },
+      {
+        "targetBand": "5",
+        "targetLevelNum": 5,
+        "covered": 147,
+        "total": 3557,
+        "pct": 4,
+        "toLearn": 3410
+      },
+      {
+        "targetBand": "6",
+        "targetLevelNum": 6,
+        "covered": 147,
+        "total": 5334,
+        "pct": 3,
+        "toLearn": 5187
+      },
+      {
+        "targetBand": "7-9",
+        "targetLevelNum": 7,
+        "covered": 147,
+        "total": 10896,
+        "pct": 1,
+        "toLearn": 10749
+      }
+    ],
+    "2": [
+      {
+        "targetBand": "1",
+        "targetLevelNum": 1,
+        "covered": 198,
+        "total": 300,
+        "pct": 66,
+        "toLearn": 102
+      },
+      {
+        "targetBand": "2",
+        "targetLevelNum": 2,
+        "covered": 271,
+        "total": 497,
+        "pct": 55,
+        "toLearn": 226
+      },
+      {
+        "targetBand": "3",
+        "targetLevelNum": 3,
+        "covered": 284,
+        "total": 988,
+        "pct": 29,
+        "toLearn": 704
+      },
+      {
+        "targetBand": "4",
+        "targetLevelNum": 4,
+        "covered": 284,
+        "total": 1978,
+        "pct": 14,
+        "toLearn": 1694
+      },
+      {
+        "targetBand": "5",
+        "targetLevelNum": 5,
+        "covered": 288,
+        "total": 3557,
+        "pct": 8,
+        "toLearn": 3269
+      },
+      {
+        "targetBand": "6",
+        "targetLevelNum": 6,
+        "covered": 288,
+        "total": 5334,
+        "pct": 5,
+        "toLearn": 5046
+      },
+      {
+        "targetBand": "7-9",
+        "targetLevelNum": 7,
+        "covered": 288,
+        "total": 10896,
+        "pct": 3,
+        "toLearn": 10608
+      }
+    ],
+    "3": [
+      {
+        "targetBand": "1",
+        "targetLevelNum": 1,
+        "covered": 204,
+        "total": 300,
+        "pct": 68,
+        "toLearn": 96
+      },
+      {
+        "targetBand": "2",
+        "targetLevelNum": 2,
+        "covered": 311,
+        "total": 497,
+        "pct": 63,
+        "toLearn": 186
+      },
+      {
+        "targetBand": "3",
+        "targetLevelNum": 3,
+        "covered": 550,
+        "total": 988,
+        "pct": 56,
+        "toLearn": 438
+      },
+      {
+        "targetBand": "4",
+        "targetLevelNum": 4,
+        "covered": 570,
+        "total": 1978,
+        "pct": 29,
+        "toLearn": 1408
+      },
+      {
+        "targetBand": "5",
+        "targetLevelNum": 5,
+        "covered": 574,
+        "total": 3557,
+        "pct": 16,
+        "toLearn": 2983
+      },
+      {
+        "targetBand": "6",
+        "targetLevelNum": 6,
+        "covered": 575,
+        "total": 5334,
+        "pct": 11,
+        "toLearn": 4759
+      },
+      {
+        "targetBand": "7-9",
+        "targetLevelNum": 7,
+        "covered": 575,
+        "total": 10896,
+        "pct": 5,
+        "toLearn": 10321
+      }
+    ],
+    "4": [
+      {
+        "targetBand": "1",
+        "targetLevelNum": 1,
+        "covered": 207,
+        "total": 300,
+        "pct": 69,
+        "toLearn": 93
+      },
+      {
+        "targetBand": "2",
+        "targetLevelNum": 2,
+        "covered": 319,
+        "total": 497,
+        "pct": 64,
+        "toLearn": 178
+      },
+      {
+        "targetBand": "3",
+        "targetLevelNum": 3,
+        "covered": 612,
+        "total": 988,
+        "pct": 62,
+        "toLearn": 376
+      },
+      {
+        "targetBand": "4",
+        "targetLevelNum": 4,
+        "covered": 1095,
+        "total": 1978,
+        "pct": 55,
+        "toLearn": 883
+      },
+      {
+        "targetBand": "5",
+        "targetLevelNum": 5,
+        "covered": 1152,
+        "total": 3557,
+        "pct": 32,
+        "toLearn": 2405
+      },
+      {
+        "targetBand": "6",
+        "targetLevelNum": 6,
+        "covered": 1158,
+        "total": 5334,
+        "pct": 22,
+        "toLearn": 4176
+      },
+      {
+        "targetBand": "7-9",
+        "targetLevelNum": 7,
+        "covered": 1160,
+        "total": 10896,
+        "pct": 11,
+        "toLearn": 9736
+      }
+    ],
+    "5": [
+      {
+        "targetBand": "1",
+        "targetLevelNum": 1,
+        "covered": 209,
+        "total": 300,
+        "pct": 70,
+        "toLearn": 91
+      },
+      {
+        "targetBand": "2",
+        "targetLevelNum": 2,
+        "covered": 323,
+        "total": 497,
+        "pct": 65,
+        "toLearn": 174
+      },
+      {
+        "targetBand": "3",
+        "targetLevelNum": 3,
+        "covered": 628,
+        "total": 988,
+        "pct": 64,
+        "toLearn": 360
+      },
+      {
+        "targetBand": "4",
+        "targetLevelNum": 4,
+        "covered": 1224,
+        "total": 1978,
+        "pct": 62,
+        "toLearn": 754
+      },
+      {
+        "targetBand": "5",
+        "targetLevelNum": 5,
+        "covered": 2050,
+        "total": 3557,
+        "pct": 58,
+        "toLearn": 1507
+      },
+      {
+        "targetBand": "6",
+        "targetLevelNum": 6,
+        "covered": 2307,
+        "total": 5334,
+        "pct": 43,
+        "toLearn": 3027
+      },
+      {
+        "targetBand": "7-9",
+        "targetLevelNum": 7,
+        "covered": 2430,
+        "total": 10896,
+        "pct": 22,
+        "toLearn": 8466
+      }
+    ],
+    "6": [
+      {
+        "targetBand": "1",
+        "targetLevelNum": 1,
+        "covered": 209,
+        "total": 300,
+        "pct": 70,
+        "toLearn": 91
+      },
+      {
+        "targetBand": "2",
+        "targetLevelNum": 2,
+        "covered": 323,
+        "total": 497,
+        "pct": 65,
+        "toLearn": 174
+      },
+      {
+        "targetBand": "3",
+        "targetLevelNum": 3,
+        "covered": 628,
+        "total": 988,
+        "pct": 64,
+        "toLearn": 360
+      },
+      {
+        "targetBand": "4",
+        "targetLevelNum": 4,
+        "covered": 1237,
+        "total": 1978,
+        "pct": 63,
+        "toLearn": 741
+      },
+      {
+        "targetBand": "5",
+        "targetLevelNum": 5,
+        "covered": 2218,
+        "total": 3557,
+        "pct": 62,
+        "toLearn": 1339
+      },
+      {
+        "targetBand": "6",
+        "targetLevelNum": 6,
+        "covered": 3154,
+        "total": 5334,
+        "pct": 59,
+        "toLearn": 2180
+      },
+      {
+        "targetBand": "7-9",
+        "targetLevelNum": 7,
+        "covered": 4802,
+        "total": 10896,
+        "pct": 44,
+        "toLearn": 6094
+      }
+    ]
+  }
+}
