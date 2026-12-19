@@ -82,10 +82,20 @@ Full diff files in [`diff/`](diff/):
 ## Free Online Study & Teacher Tools (HanziDock)
 
 - **[HSK 2.0 vs 3.0 Diff Workbench](https://hanzidock.com/hsk/diff)** — Interactive gap calculator and filterable 10,896-word explorer
-- **[Free Tianzige Writing Worksheets](https://hanzidock.com/worksheets)** — Printable A4 & US Letter Chinese character tracing PDFs with stroke order and pinyin (no watermark)
+- **[Free Tianzige Writing Worksheets](https://hanzidock.com/worksheets)** — Printable A4 & US Letter Chinese character tracing PDFs (up to 10 unique characters per custom sheet plus unlimited blank Tianzige/Mizige paper free, no signup)
 - **[HSK 3.0 Practice Tests](https://hanzidock.com/hsk/practice-test)** — Free diagnostic quizzes (Levels 1–6) with Anki CSV / worksheet export for missed words
 - **[214 Kangxi Radicals Chart](https://hanzidock.com/radicals)** — Complete radical explorer and printable reference chart
-- **[HSK 3.0 Teacher Lesson Prep](https://hanzidock.com/tools/hsk-lesson-prep)** — Paste any Chinese passage to audit word levels against HSK 3.0 and flag 2.0 → 3.0 shifts
+- **[HSK 3.0 Teacher Lesson Prep](https://hanzidock.com/tools/hsk-lesson-prep)** — Browser-local HSK 1–9 lexicon scanning (no passage upload) to flag out-of-syllabus words and 2.0 → 3.0 shifts
+
+---
+
+## Guides, Comparisons & Privacy (HanziDock)
+
+- **[Printable Chinese Writing Worksheet Generators Compared (2026)](https://hanzidock.com/guides/chinese-writing-worksheet-generators-comparison)** — Free character caps, watermarks, A4/US Letter PDF support, and stroke-order strips across Arch Chinese, Purple Culture, Skritter, and newer free tools
+- **[One-Time Payment Alternatives to Skritter & Hack Chinese](https://hanzidock.com/guides/skritter-hack-chinese-one-time-alternatives)** — Comparing recurring subscriptions vs complete HSK 1–6 writing workbooks (1,940 chars), gap-word Anki decks, and free DIY setups
+- **[Fix Missing Chinese Fonts, Garbled Pinyin Tones & Cut-Off A4 Grids](https://hanzidock.com/guides/fix-chinese-worksheet-pdf-fonts-pinyin-safari-ipad)** — Troubleshooting CJK glyph boxes, combining diacritics, and Safari/iPad worksheet PDF export issues
+- **[Browser Chinese Tools: School Safety & Local Privacy Guide](https://hanzidock.com/guides/browser-chinese-tools-student-privacy-guide)** — Zero-account classroom checklist and offline verification test for local dictionary-based HSK analyzers
+- **[Classroom & Student Privacy Policy](https://hanzidock.com/privacy#classroom-privacy)** — Transparent breakdown of local browser storage, default local Lesson Prep scanning, and opt-in AI boundaries
 
 ---
 
